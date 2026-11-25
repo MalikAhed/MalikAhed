@@ -17,7 +17,7 @@
       <h3>What I build</h3>
       <p>I turn complex workflows into calm, useful browser products that help people learn, decide, and get things done.</p>
       <p>My work spans learning platforms, offline-first PWAs, developer tools, and interactive WebGL experiences, with a focus on clear flows and thoughtful details.</p>
-      <p><strong>Khotwa</strong> is my education startup: a structured learning workspace that connects trusted source material, practice, worked solutions, review cards, and measurable progress.</p>
+      <p><strong><a href="https://khutwaa.pages.dev/">Khutwa</a></strong> is my education startup: a structured learning workspace that connects trusted source material, practice, worked solutions, review cards, and measurable progress.</p>
     </td>
     <td width="50%" valign="top">
       <h3>Currently focused on</h3>
@@ -32,11 +32,11 @@
   </tr>
 </table>
 
-## Khotwa
+## Khutwa
 
-Khotwa is my education startup. It is a learning workspace designed to make study progress easier to follow, from lessons and practice questions to review cards and worked solutions.
+Khutwa is my education startup. It is a learning workspace designed to make study progress easier to follow, from lessons and practice questions to review cards and worked solutions.
 
-[Watch the Khotwa launch video](./Khutwa-launch-v3-1080p.mp4)
+[Open the Khutwa app](https://khutwaa.pages.dev/)
 
 ## What I work with
 
@@ -68,11 +68,11 @@ Khotwa is my education startup. It is a learning workspace designed to make stud
 
 | Project | What it does | Demo | Repo |
 | --- | --- | --- | --- |
-| Khotwa · Tawjihi Learning App | Structured learning workspace with lessons, practice flows, worked solutions, and progress tracking. | <a href="https://malikahed.github.io/tawjihi-learning-app/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/tawjihi-learning-app"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
+| Khutwa · Education startup | Structured Tawjihi learning workspace with lessons, practice questions, worked solutions, and progress tracking. | [Open the app](https://khutwaa.pages.dev/) | |
+| WeatherAPI SDK | TypeScript client for current weather, forecasts, and location search. | | <a href="https://github.com/MalikAhed/WeatherAPI-sdk"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
 | StockThink | Private, zero-server chess analysis powered by Stockfish WebAssembly and explainable move commentary. | <a href="https://malikahed.github.io/stockthink/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/stockthink"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
 | Murajaa | Offline-first flashcards with spaced repetition, progress tracking, and JSON import/export. | <a href="https://malikahed.github.io/Murajaa/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/Murajaa"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
 | Portfolio World | Interactive Three.js/WebGL portfolio focused on composition, interaction, and performance. | <a href="https://malikahed.github.io/portfolio/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/portfolio"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
-| Rocket Arena Web | Playable browser game with AI opponents and a complete web build. | <a href="https://malikahed.github.io/rocket-arena-web/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/rocket-arena-web"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
 
 ## How I work
 
