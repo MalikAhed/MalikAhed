@@ -38,6 +38,12 @@ Khutwa is my education startup. It is a learning workspace designed to make stud
 
 [Open the Khutwa app](https://khutwaa.pages.dev/)
 
+## WeatherAPI SDK for Voxgig
+
+I used Voxgig SDKGen to build a TypeScript client for current weather, forecasts, and location search.
+
+[View the WeatherAPI SDK](https://github.com/MalikAhed/WeatherAPI-sdk)
+
 ## What I work with
 
 <p align="center">
