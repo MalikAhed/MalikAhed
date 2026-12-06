@@ -18,6 +18,7 @@
       <p>I turn complex workflows into calm, useful browser products that help people learn, decide, and get things done.</p>
       <p>My work spans learning platforms, offline-first PWAs, developer tools, and interactive WebGL experiences, with a focus on clear flows and thoughtful details.</p>
       <p><strong><a href="https://khutwaa.pages.dev/">Khutwa</a></strong> is my education startup: a structured learning workspace that connects trusted source material, practice, worked solutions, review cards, and measurable progress.</p>
+      <p><strong><a href="https://malikahed.github.io/dukkan-pos/">Dukkan POS</a></strong> helps small shops in Gaza scan barcodes with a phone instead of buying a dedicated scanner, look up prices, and record sales and customer debts offline instead of in a notebook.</p>
     </td>
     <td width="50%" valign="top">
       <h3>Currently focused on</h3>
@@ -36,7 +37,7 @@
 
 Khutwa is my education startup. It is a learning workspace designed to make study progress easier to follow, from lessons and practice questions to review cards and worked solutions.
 
-[Open the Khutwa app](https://khutwaa.pages.dev/)
+[Open the Khutwa web app](https://khutwaa.pages.dev/)
 
 ## WeatherAPI SDK for Voxgig
 
@@ -74,7 +75,8 @@ I used Voxgig SDKGen to build a TypeScript client for current weather, forecasts
 
 | Project | What it does | Demo | Repo |
 | --- | --- | --- | --- |
-| Khutwa · Education startup | Structured Tawjihi learning workspace with lessons, practice questions, worked solutions, and progress tracking. | [Open the app](https://khutwaa.pages.dev/) | |
+| Khutwa · Education startup | Structured Tawjihi learning workspace with lessons, practice questions, worked solutions, and progress tracking. | [Open the web app](https://khutwaa.pages.dev/) | [Repo](https://github.com/MalikAhed/khutwa-webapp) |
+| Dukkan POS | Offline point of sale for small shops in Gaza. Use a phone instead of a dedicated barcode scanner to look up prices and track sales and customer debts without a paper notebook. | <a href="https://malikahed.github.io/dukkan-pos/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/dukkan-pos"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
 | WeatherAPI SDK | TypeScript client for current weather, forecasts, and location search. | | <a href="https://github.com/MalikAhed/WeatherAPI-sdk"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
 | StockThink | Private, zero-server chess analysis powered by Stockfish WebAssembly and explainable move commentary. | <a href="https://malikahed.github.io/stockthink/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/stockthink"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
 | Murajaa | Offline-first flashcards with spaced repetition, progress tracking, and JSON import/export. | <a href="https://malikahed.github.io/Murajaa/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/Murajaa"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
