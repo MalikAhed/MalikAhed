@@ -35,7 +35,9 @@
 
 ## Khutwa
 
-Khutwa is my education startup. It is a learning workspace designed to make study progress easier to follow, from lessons and practice questions to review cards and worked solutions.
+Khutwa is a Tawjihi learning web app with lessons, practice questions, worked solutions, and review cards. Subscribers can keep studying downloaded lessons offline.
+
+I built an IndexedDB outbox that keeps answers on the device until the Cloudflare backend confirms receipt. If the connection drops or the response is lost, retries don’t double-count progress. [See the browser tests for offline sync and safe retries](https://github.com/MalikAhed/khutwa-webapp/blob/main/tests/browser/browser-progress-sync.mjs).
 
 [Open the Khutwa web app](https://khutwaa.pages.dev/)
 
@@ -75,7 +77,7 @@ I used Voxgig SDKGen to build a TypeScript client for current weather, forecasts
 
 | Project | What it does | Demo | Repo |
 | --- | --- | --- | --- |
-| Khutwa · Education startup | Structured Tawjihi learning workspace with lessons, practice questions, worked solutions, and progress tracking. | [Open the web app](https://khutwaa.pages.dev/) | [Repo](https://github.com/MalikAhed/khutwa-webapp) |
+| Khutwa · Education startup | Tawjihi learning web app with offline lessons for subscribers. An IndexedDB outbox saves answers locally and syncs them when the connection returns. | [Open the web app](https://khutwaa.pages.dev/) | [Repo](https://github.com/MalikAhed/khutwa-webapp) |
 | Dukkan POS | Offline point of sale for small shops in Gaza. Use a phone instead of a dedicated barcode scanner to look up prices and track sales and customer debts without a paper notebook. | <a href="https://malikahed.github.io/dukkan-pos/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/dukkan-pos"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
 | WeatherAPI SDK | TypeScript client for current weather, forecasts, and location search. | | <a href="https://github.com/MalikAhed/WeatherAPI-sdk"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
 | StockThink | Private, zero-server chess analysis powered by Stockfish WebAssembly and explainable move commentary. | <a href="https://malikahed.github.io/stockthink/"><img src="https://img.shields.io/badge/Demo-22C55E?style=for-the-badge" alt="Demo" /></a> | <a href="https://github.com/MalikAhed/stockthink"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" /></a> |
