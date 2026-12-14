@@ -33,6 +33,14 @@
   </tr>
 </table>
 
+## Open-source contributions
+
+**[REA](https://github.com/morluto/rea) — CI observability · December 2026**
+
+Contributed a custom Vitest reporter that logs active test modules and progress every 30 seconds in fast built-dependent GitHub Actions shards, helping diagnose interrupted test runs. Added regression coverage for reporting, cancellation and report compatibility. The PR documents 512 passing focused tests, and GitHub Actions CI succeeded.
+
+[**Merged PR #14685 — changelog credit included**](https://github.com/morluto/rea/pull/14685)
+
 ## Khutwa
 
 Khutwa is a Tawjihi learning web app with lessons, practice questions, worked solutions, and review cards. Subscribers can keep studying downloaded lessons offline.
