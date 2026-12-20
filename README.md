@@ -4,15 +4,24 @@ Full-stack developer and computer engineering student in Gaza, Palestine. I buil
 
 [Portfolio](https://malikahed.github.io/portfolio/?view=work) · [LinkedIn](https://www.linkedin.com/in/malik-abuallatta-a6849a37b/) · [Email](mailto:malikabuallatta@gmail.com)
 
-## Open source
+## Open source · [REA](https://github.com/morluto/rea)
 
-I contributed three merged changes to [REA](https://github.com/morluto/rea), a project with over 500,000 GitHub stars as of December 2026.
+[**20 merged pull requests**](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3AMalikAhed) across REA’s analysis engine, command-line interface, CI and multilingual documentation.
 
-| Problem | What I changed | Merged PR |
+### Performance highlights
+
+| Change | Before → after | What I changed |
 | --- | --- | --- |
-| Interrupted CI runs lost the final test report. | I wrote a Vitest reporter that logs active files, elapsed time and completion counts every 30 seconds. | [#14685](https://github.com/morluto/rea/pull/14685) |
-| A test could start and stop between two reports. | I added a per-file event journal and reserved time to save diagnostics before the job timeout. | [#19551](https://github.com/morluto/rea/pull/19551) |
-| A successful CLI command could exit with an error when its data contained a field like `healthy: false`. | I carried the command’s own verdict through result delivery, keeping the exit code independent of the data. | [#19552](https://github.com/morluto/rea/pull/19552) |
+| [Snapshot staging](https://github.com/morluto/rea/pull/22272) | **134 → 72 ms** | I cached failed lookups so 1,000 queries sharing a broken chain of 500 records could reuse the result. Replay still requires complete evidence. |
+| [JSON size checks](https://github.com/morluto/rea/pull/22273) | **44 → 21 ms** | I counted bytes directly instead of building temporary JSON strings. A 20,000-entity state measured exactly 3,052,936 bytes in both versions. |
+
+*Warm medians from local Node.js benchmarks. The linked PRs include test cases, methodology and memory tradeoffs.*
+
+### Reliability and usability
+
+- **[CI diagnostics](https://github.com/morluto/rea/pull/14685)** · I built a Vitest reporter that shows which files are still running every 30 seconds, then added a [per-file event journal](https://github.com/morluto/rea/pull/19551) to capture what happens between reports before a timeout.
+- **[CLI exit codes](https://github.com/morluto/rea/pull/19552)** · I separated command outcomes from returned data so a successful command can report `healthy: false` without signaling failure to a script.
+- **[Arabic guide search](https://github.com/morluto/rea/pull/22195)** · I made search ignore optional Arabic vowel marks. Typing **تتبع كود** now finds **تتبّع كود التصدير** while preserving the original spelling on screen.
 
 ## Selected work
 
